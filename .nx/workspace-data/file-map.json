@@ -1,0 +1,155 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".github/prompts/monitor-ci.prompt.md",
+        "hash": "2706560079739025984"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/references/log-and-report-assets.md",
+        "hash": "11629201207562474251"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "385309459544074830"
+      },
+      {
+        "file": ".github/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": ".github/skills/nx-workspace/SKILL.md",
+        "hash": "8846712569351474936"
+      },
+      {
+        "file": ".github/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": "package.json",
+        "hash": "18358944505195584224"
+      },
+      {
+        "file": ".github/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".github/skills/nx-cloud-api/references/extraction-and-calculation.md",
+        "hash": "2837451299410480993"
+      },
+      {
+        "file": ".github/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": "apps/api/src/index.ts",
+        "hash": "253130177690730276"
+      },
+      {
+        "file": ".github/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
+      },
+      {
+        "file": ".github/skills/nx-cloud-ci-failure-review/SKILL.md",
+        "hash": "10052789023764591625"
+      },
+      {
+        "file": ".github/skills/nx-generate/SKILL.md",
+        "hash": "13913706133900298745"
+      },
+      {
+        "file": ".github/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": ".github/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": ".github/skills/monitor-ci/references/fix-flows.md",
+        "hash": "10043923144049437139"
+      },
+      {
+        "file": "apps/api/data/counter.json",
+        "hash": "6614881670209369480"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "16378430797951608238"
+      },
+      {
+        "file": ".github/skills/monitor-ci/SKILL.md",
+        "hash": "3864522841306718739"
+      },
+      {
+        "file": ".github/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "15962953667135965087"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/references/artifact-integrity.md",
+        "hash": "5456228372921658739"
+      },
+      {
+        "file": ".github/skills/nx-import/references/JEST.md",
+        "hash": "17388362190464741914"
+      },
+      {
+        "file": "apps/api/package-lock.json",
+        "hash": "13643695988484166541"
+      },
+      {
+        "file": ".github/skills/nx-cloud-api/SKILL.md",
+        "hash": "5294559691950723013"
+      },
+      {
+        "file": "apps/api/package.json",
+        "hash": "7917745006306236847"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "3693179293707062853"
+      },
+      {
+        "file": "apps/api/tsconfig.json",
+        "hash": "17070143096646006726"
+      },
+      {
+        "file": ".github/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/SKILL.md",
+        "hash": "4748433678277098206"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "2027818105888162093"
+      },
+      {
+        "file": ".github/agents/ci-monitor-subagent.agent.md",
+        "hash": "9330328125511211617"
+      },
+      {
+        "file": ".github/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": "nx.json",
+        "hash": "7139676865430921099"
+      }
+    ],
+    "projectFileMap": {}
+  },
+  "externalNodesHash": "14172300491228323963",
+  "lockFileHash": "2920507678588837551",
+  "typescriptResolvable": false,
+  "catalogsHash": "5136264579831701344"
+}

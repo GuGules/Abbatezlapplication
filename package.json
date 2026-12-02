@@ -1,0 +1,13 @@
+{
+  "name": "abattezLaCitadelle",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nx"
+  },
+  "devDependencies": {
+    "nx": "24.1.0"
+  },
+  "dependencies": {
+  }
+}
