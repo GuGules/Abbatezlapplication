@@ -68,6 +68,6 @@ jobs:
       - name: Envoi de l’image docker sur le registre GCR
         run : |
           docker tag abattezlapi ghcr.io/gugules/abattezlapplication/api:${{ needs.generateVersionTag.outputs.tag }}
-          docker push ghcr.io/gugules/abattezlapi:${{ needs.generateVersionTag.outputs.tag }}
+          docker push ghcr.io/gugules/abattezlapplication/api:${{ needs.generateVersionTag.outputs.tag }}
           docker tag abattezlapi ghcr.io/gugules/abattezlapplication/api:latest
-          docker push ghcr.io/gugules/abattezlapi:latest
+          docker push ghcr.io/gugules/abattezlapplication/api:latest
