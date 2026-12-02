@@ -1,4 +1,4 @@
-name: Build and deploy to Vercel
+name: Build and deploy API Image
 
 on:
   push:
@@ -6,14 +6,33 @@ on:
       - main
 
 jobs:
+  
+  generateVersionTag:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      tag: ${{ steps.version_step.outputs.majorMinorPatch }}
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - name: Install GitVersion
+      uses: gittools/actions/gitversion/setup@v4.2.0
+      with:
+        versionSpec: '6.4.x'
+    - name: Determine Version
+      id: version_step # step id used as a reference for output values
+      uses: gittools/actions/gitversion/execute@v4.2.0
+      with:
+        configFilePath: ./.github/config/gitversion.yml
+
   deploy:
     runs-on: ubuntu-latest
-    environment: production
-
-    env:
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_API_PROJECT_ID }}
-
+    permissions:
+      contents: write
+      packages: write  
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
@@ -24,23 +43,31 @@ jobs:
           node-version: 24
           cache: npm
 
+      - name: Configuration de l’environnement Docker
+        uses: docker/setup-docker-action@v4.5.0
+
       - name: Ouvrir le projet
         run: cd apps/api
 
       - name: Installer les dépendances
         run: npm install
 
-      - name: Installer Vercel CLI
-        run: npm install --global vercel@latest
+      - name: Compilation de l'api
+        run: npm run build
 
-      - name: Récupérer la configuration Vercel
-        run: vercel pull --yes --environment=production --token="${{ secrets.VERCEL_TOKEN }}"
+      - name: Connexion au GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Construire le projet
-        run: vercel build --prod --yes --token="${{ secrets.VERCEL_TOKEN }}"
-        env:
-          VITE_PV_LICENCE_KEY: ${{ secrets.VITE_PV_LICENCE_KEY }}
-          VITE_API: ${{ secrets.VITE_PV_LICENCE_KEY }}
+      - name: Construction de l’image docker
+        run: docker build -t abattezlapi .
 
-      - name: Déployer sur Vercel
-        run: vercel deploy --prod --prebuilt --yes --token="${{ secrets.VERCEL_TOKEN }}"
+      - name: Envoi de l’image docker sur le registre GCR
+        run : |
+          docker tag abattezlapi ghcr.io/gugules/abattezlapi:${{ needs.generateVersionTag.outputs.tag }}
+          docker push ghcr.io/gugules/abattezlapi:${{ needs.generateVersionTag.outputs.tag }}
+          docker tag abattezlapi ghcr.io/gugules/abattezlapi:latest
+          docker push ghcr.io/gugules/abattezlapi:latest
