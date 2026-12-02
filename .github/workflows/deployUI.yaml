@@ -27,9 +27,6 @@ jobs:
           node-version: 24
           cache: npm
 
-      - name: Ouvrir le projet
-        run: cd apps/ui
-
       - name: Installer les dépendances
         run: npm install
 
