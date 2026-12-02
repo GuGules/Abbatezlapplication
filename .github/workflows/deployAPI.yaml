@@ -33,6 +33,9 @@ jobs:
     permissions:
       contents: write
       packages: write  
+    defaults:
+      run:
+        working-directory: ./apps/api
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
@@ -45,9 +48,6 @@ jobs:
 
       - name: Configuration de l’environnement Docker
         uses: docker/setup-docker-action@v4.5.0
-
-      - name: Ouvrir le projet
-        run: cd apps/api
 
       - name: Installer les dépendances
         run: npm install
