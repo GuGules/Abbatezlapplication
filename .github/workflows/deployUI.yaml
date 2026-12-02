@@ -9,6 +9,9 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: production
+    defaults:
+      run:
+        working-directory: ./apps/ui
 
     env:
       VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
