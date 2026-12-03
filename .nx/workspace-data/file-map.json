@@ -1,0 +1,326 @@
+{
+  "version": "6.0",
+  "nxVersion": "24.1.0",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {
+      "api": [
+        {
+          "file": "apps/api/.gitignore",
+          "hash": "16298947071625280657"
+        },
+        {
+          "file": "apps/api/Dockerfile",
+          "hash": "10492012389358392052"
+        },
+        {
+          "file": "apps/api/dist/index.d.ts",
+          "hash": "9181775532821678833"
+        },
+        {
+          "file": "apps/api/dist/index.d.ts.map",
+          "hash": "7742795226779192450"
+        },
+        {
+          "file": "apps/api/dist/index.js",
+          "hash": "13554185354919116980"
+        },
+        {
+          "file": "apps/api/dist/index.js.map",
+          "hash": "1605552166721522049"
+        },
+        {
+          "file": "apps/api/dist/lib/libDada.d.ts",
+          "hash": "1481258769293937632"
+        },
+        {
+          "file": "apps/api/dist/lib/libDada.d.ts.map",
+          "hash": "9584222426810217295"
+        },
+        {
+          "file": "apps/api/dist/lib/libDada.js",
+          "hash": "10760593239262028965"
+        },
+        {
+          "file": "apps/api/dist/lib/libDada.js.map",
+          "hash": "7337276753282257220"
+        },
+        {
+          "file": "apps/api/package-lock.json",
+          "hash": "4975431930180126047"
+        },
+        {
+          "file": "apps/api/package.json",
+          "hash": "8254839870899583407",
+          "deps": [
+            "npm:@types/cors",
+            "npm:@types/express",
+            "npm:@types/node",
+            "npm:tsx",
+            "npm:cors",
+            "npm:express",
+            "npm:typescript@7.0.2"
+          ]
+        },
+        {
+          "file": "apps/api/src/index.ts",
+          "hash": "16068963833159104159"
+        },
+        {
+          "file": "apps/api/src/lib/libDada.ts",
+          "hash": "17764823161991460463"
+        },
+        {
+          "file": "apps/api/tsconfig.json",
+          "hash": "6410815589883517532"
+        }
+      ],
+      "AbattezLaCitadelle": [
+        {
+          "file": "apps/ui/.gitignore",
+          "hash": "14571411883348526302"
+        },
+        {
+          "file": "apps/ui/.vscode/extensions.json",
+          "hash": "16021394377307854705"
+        },
+        {
+          "file": "apps/ui/Dockerfile",
+          "hash": "653768320873964371"
+        },
+        {
+          "file": "apps/ui/README.md",
+          "hash": "9294296907413385712"
+        },
+        {
+          "file": "apps/ui/index.html",
+          "hash": "16188456610565363479"
+        },
+        {
+          "file": "apps/ui/package-lock.json",
+          "hash": "16657186036300170409"
+        },
+        {
+          "file": "apps/ui/package.json",
+          "hash": "7070106967696828471",
+          "deps": [
+            "npm:@types/node",
+            "npm:@vitejs/plugin-vue",
+            "npm:@vue/tsconfig",
+            "npm:typescript",
+            "npm:vite",
+            "npm:vite-plugin-pwa",
+            "npm:vue-tsc",
+            "npm:@primeuix/themes",
+            "npm:pinia",
+            "npm:primevue",
+            "npm:vue"
+          ]
+        },
+        {
+          "file": "apps/ui/public/abattttttttttteeezzzzzz.mp3",
+          "hash": "11948935603571508741"
+        },
+        {
+          "file": "apps/ui/public/favicon.png",
+          "hash": "18154236948322290124"
+        },
+        {
+          "file": "apps/ui/public/icons.svg",
+          "hash": "4514104262053905079"
+        },
+        {
+          "file": "apps/ui/public/lfi.png",
+          "hash": "3161104229684242277"
+        },
+        {
+          "file": "apps/ui/src/App.vue",
+          "hash": "3537939070678402986"
+        },
+        {
+          "file": "apps/ui/src/assets/hero.png",
+          "hash": "8887776959365123467"
+        },
+        {
+          "file": "apps/ui/src/assets/vite.svg",
+          "hash": "5648276544205334114"
+        },
+        {
+          "file": "apps/ui/src/assets/vue.svg",
+          "hash": "6215844894841429247"
+        },
+        {
+          "file": "apps/ui/src/components/AbattezLaCitadelleButton.vue",
+          "hash": "5207707780954120127"
+        },
+        {
+          "file": "apps/ui/src/main.ts",
+          "hash": "14366889388870158916"
+        },
+        {
+          "file": "apps/ui/src/stores/clickerStore.ts",
+          "hash": "11544029564499233883"
+        },
+        {
+          "file": "apps/ui/src/style.css",
+          "hash": "9493907908494421174"
+        },
+        {
+          "file": "apps/ui/tsconfig.app.json",
+          "hash": "12856169462469258554"
+        },
+        {
+          "file": "apps/ui/tsconfig.json",
+          "hash": "11226547063925144724"
+        },
+        {
+          "file": "apps/ui/tsconfig.node.json",
+          "hash": "17992842862646859015"
+        },
+        {
+          "file": "apps/ui/vite.config.ts",
+          "hash": "15517991985914140351"
+        }
+      ]
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".github/agents/ci-monitor-subagent.agent.md",
+        "hash": "9330328125511211617"
+      },
+      {
+        "file": ".github/config/gitversion.yml",
+        "hash": "7765170894615645876"
+      },
+      {
+        "file": ".github/prompts/monitor-ci.prompt.md",
+        "hash": "2706560079739025984"
+      },
+      {
+        "file": ".github/skills/link-workspace-packages/SKILL.md",
+        "hash": "15436383388001770446"
+      },
+      {
+        "file": ".github/skills/monitor-ci/SKILL.md",
+        "hash": "3864522841306718739"
+      },
+      {
+        "file": ".github/skills/monitor-ci/references/fix-flows.md",
+        "hash": "10043923144049437139"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-poll-decide.mjs",
+        "hash": "16378430797951608238"
+      },
+      {
+        "file": ".github/skills/monitor-ci/scripts/ci-state-update.mjs",
+        "hash": "15962953667135965087"
+      },
+      {
+        "file": ".github/skills/nx-cloud-api/SKILL.md",
+        "hash": "5294559691950723013"
+      },
+      {
+        "file": ".github/skills/nx-cloud-api/references/extraction-and-calculation.md",
+        "hash": "2837451299410480993"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/SKILL.md",
+        "hash": "4748433678277098206"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/references/artifact-integrity.md",
+        "hash": "5456228372921658739"
+      },
+      {
+        "file": ".github/skills/nx-cloud-cache-investigator/references/log-and-report-assets.md",
+        "hash": "11629201207562474251"
+      },
+      {
+        "file": ".github/skills/nx-cloud-ci-failure-review/SKILL.md",
+        "hash": "10052789023764591625"
+      },
+      {
+        "file": ".github/skills/nx-generate/SKILL.md",
+        "hash": "13913706133900298745"
+      },
+      {
+        "file": ".github/skills/nx-import/SKILL.md",
+        "hash": "5320545115991037698"
+      },
+      {
+        "file": ".github/skills/nx-import/references/ESLINT.md",
+        "hash": "13530282936503679323"
+      },
+      {
+        "file": ".github/skills/nx-import/references/GRADLE.md",
+        "hash": "3571850575232446918"
+      },
+      {
+        "file": ".github/skills/nx-import/references/JEST.md",
+        "hash": "17388362190464741914"
+      },
+      {
+        "file": ".github/skills/nx-import/references/NEXT.md",
+        "hash": "10590097548337933652"
+      },
+      {
+        "file": ".github/skills/nx-import/references/TURBOREPO.md",
+        "hash": "16683618674426785182"
+      },
+      {
+        "file": ".github/skills/nx-import/references/VITE.md",
+        "hash": "18159188461087437582"
+      },
+      {
+        "file": ".github/skills/nx-plugins/SKILL.md",
+        "hash": "17761452540263218782"
+      },
+      {
+        "file": ".github/skills/nx-run-tasks/SKILL.md",
+        "hash": "6310165843200780094"
+      },
+      {
+        "file": ".github/skills/nx-workspace/SKILL.md",
+        "hash": "8846712569351474936"
+      },
+      {
+        "file": ".github/skills/nx-workspace/references/AFFECTED.md",
+        "hash": "5689225252238354455"
+      },
+      {
+        "file": ".github/workflows/deployAPI.yaml",
+        "hash": "4916372384356453604"
+      },
+      {
+        "file": ".github/workflows/deployUI.yaml",
+        "hash": "11296912602924719495"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "5946663876750797425"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "15979950418397166476"
+      },
+      {
+        "file": "nx.json",
+        "hash": "2844029375982980153"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "11159170845165514152"
+      },
+      {
+        "file": "package.json",
+        "hash": "17264942600013147426"
+      }
+    ]
+  },
+  "externalNodesHash": "17232140326585760016",
+  "lockFileHash": "12895310471492865345",
+  "typescriptResolvable": true,
+  "catalogsHash": "5136264579831701344"
+}

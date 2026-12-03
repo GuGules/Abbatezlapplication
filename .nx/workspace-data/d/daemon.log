@@ -1,0 +1,108 @@
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:23.896Z - [Client] Starting new daemon server in background
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:23.906Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+DEBUG nx::native::watch::watcher: watching started origin=c:\Users\Administrator\projets\Abbatezlapplication
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.145Z - [WATCHER]: Subscribed to changes within: c:\Users\Administrator\projets\Abbatezlapplication (native)
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.147Z - New daemon starting from: c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\daemon\server\server.js
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.147Z - New daemon __dirname: c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\daemon\server
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.147Z - New daemon nxVersion: 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.148Z - New daemon getInstalledNxVersion(): 24.1.0
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.149Z - Time taken for 'workspace context init' 1.9128000000000043ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.150Z - [Server] Starting outdated check interval (20ms)
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.151Z - Started listening on: \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\bac101ac48f084249d56\d.sock
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.154Z - [LATEST-NX]: Pulling latest Nx...
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.178Z - [Client] Server available
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.179Z - [Client] Daemon server started, pid=30116
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.179Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.180Z - [Messenger] listen() complete
+DEBUG nx::native::watch::watcher: idle-window emitting events count=1
+DEBUG nx::native::watch::watcher:   [create] .nx/workspace-data/d/server-process.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.599Z - [AI-AGENTS]: Starting agent configuration status computation
+[isolated-plugin] spawned worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js" (pid: 2656, socket: \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-0-9db0ccfa.sock)
+[isolated-plugin] spawned worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json" (pid: 32144, socket: \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-1-0cc2e823.sock)
+[isolated-plugin] spawned worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 31560, socket: \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-2-ac73b73e.sock)
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.724Z - [Messenger] Sending message type: GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.725Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.864Z - Time taken for 'loadSpecifiedNxPlugins' 480.28150000000005ms
+[isolated-plugin] connected to worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js" (pid: 2656)
+[isolated-plugin] connected to worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json" (pid: 32144)
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.867Z - Established a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.867Z - Established a connection. Number of open connections: 2
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js" (pid: 2656) listening on \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-0-9db0ccfa.sock
+[1m[33mTime taken for 'plugin worker 2656 code loading' 193.8622ms[39m[22m
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js" (pid: 2656) connected
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json" (pid: 32144) listening on \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-1-0cc2e823.sock
+[1m[33mTime taken for 'plugin worker 32144 code loading' 188.1945ms[39m[22m
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json" (pid: 32144) connected
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.869Z - Time taken for 'start-plugin-worker:c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js' 266.1145ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.869Z - Time taken for 'start-plugin-worker:c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json' 254.32349999999997ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.869Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.869Z - Received raw message of length 2847
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.869Z - Received json message of type GET_CONFIGURE_AI_AGENTS_STATUS
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.870Z - Serializing response for GET_CONFIGURE_AI_AGENTS_STATUS message in json mode
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.870Z - Responding to GET_CONFIGURE_AI_AGENTS_STATUS message
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.870Z - [REQUEST]: Responding to the client. handleGetConfigureAiAgentsStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.871Z - Done responding to the client handleGetConfigureAiAgentsStatus
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.871Z - Handled json message GET_CONFIGURE_AI_AGENTS_STATUS. Handling time: 0. Response time: 1.
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:24.871Z - [Messenger] Received message, length: 104
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json" (pid: 32144) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.873Z - Time taken for 'Load Nx Plugin: c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\package-json' 719.3172ms
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 31560) listening on \\.\pipe\nx\C:\Users\ADMINI~1\AppData\Local\Temp\7439dd87\p30116-2-ac73b73e.sock
+[1m[33mTime taken for 'plugin worker 31560 code loading' 193.0075ms[39m[22m
+[isolated-plugin] connected to worker for "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 31560)
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.878Z - Time taken for 'start-plugin-worker:c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 254.71479999999997ms
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 31560) connected
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json" (pid: 31560) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.882Z - Time taken for 'Load Nx Plugin: c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\project-json\build-nodes\project-json' 728.3328ms
+[plugin-worker] "c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js" (pid: 2656) loaded successfully
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.887Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.887Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.887Z - [REQUEST]: 
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.888Z - Time taken for 'loadDefaultNxPlugins' 733.9502ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.888Z - Time taken for 'Load Nx Plugin: c:\Users\Administrator\projets\Abbatezlapplication\node_modules\nx\dist\src\plugins\js' 733.6655ms
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=5µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2µs
+[1m[33mTime taken for 'nx/core/project-json:createNodes' 0.1490000000000009ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/project-json" after createNodes
+[1m[33mTime taken for 'nx/core/package-json:createNodes' 1.1858000000000004ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/core/package-json" after createNodes
+[1m[33mTime taken for 'nx/js/dependencies-and-lockfile:createNodes' 3.542700000000025ms[39m[22m
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=2.4µs
+DEBUG nx::native::watch::watcher: flush END count=0 replies=1 mode=Delivered elapsed=1.6µs
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.899Z - Time taken for 'build-project-configs' 6.412199999999984ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.899Z - Time taken for 'createNodes:merge' 0.26729999999997744ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.899Z - Time taken for 'native-file-deps' 0.0018000000000029104ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.899Z - Time taken for 'get-workspace-files' 0.4859000000000151ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.899Z - Time taken for 'read cache' 0.20070000000009713ms
+[1m[33mTime taken for 'build typescript dependencies' 0.13459999999997763ms[39m[22m
+[isolated-plugin] shutting down worker for "nx/js/dependencies-and-lockfile" after createDependencies
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.907Z - [SYNC]: collect registered sync generators
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.911Z - Wrote project graph cache to c:\Users\Administrator\projets\Abbatezlapplication\.nx\workspace-data\project-graph.json
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.911Z - Time taken for 'total execution time for createProjectGraph()' 11.216299999999933ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.912Z - Time taken for 'createDependencies' 8.560699999999997ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.912Z - Time taken for 'nx/js/dependencies-and-lockfile:createDependencies' 8.401000000000067ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.912Z - Time taken for 'createMetadata' 0.019300000000043838ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.912Z - Time taken for 'serialize graph' 0.07049999999992451ms
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:24.912Z - Time taken for 'write cache' 3.520999999999958ms
+Fetching nx...
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:33.954Z - [LATEST-NX]: Successfully pulled latest Nx to C:\Users\Administrator\.nx\tmp\tmp-30116-2ml3mvmLARqv
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:33.956Z - [NX-CONSOLE]: Using local implementation (NX_USE_LOCAL=true or inner call)
+DEBUG nx::native::ide::install: Detected editor: Unknown
+DEBUG nx::native::ide::install: Editor command 'code.cmd' not found
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:33.969Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code-insiders.cmd' is installed
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code-insiders.cmd --list-extensions
+DEBUG nx::native::ide::install: Nx Console extension is not installed
+DEBUG nx::native::ide::install: Editor command 'cursor.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor.cmd --list-extensions
+DEBUG nx::native::ide::install: Command 'cursor.cmd' not found, cannot check extension status
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:34.435Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 3 partially configured, 2 non-configured
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.168Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.169Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.170Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.171Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.171Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.170Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.170Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.504Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.504Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.505Z - [Messenger] Socket error: write EPIPE

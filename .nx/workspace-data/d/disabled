@@ -1,0 +1,26 @@
+Error: write EPIPE
+
+Messages from the log:
+DEBUG nx::native::ide::install: Editor command 'code.cmd' not found
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:33.969Z - [NX-CONSOLE]: Console status check completed, shouldPrompt: false
+DEBUG nx::native::ide::install: Editor command 'code-insiders.cmd' is installed
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: code-insiders.cmd --list-extensions
+DEBUG nx::native::ide::install: Nx Console extension is not installed
+DEBUG nx::native::ide::install: Editor command 'cursor.cmd' not found
+DEBUG nx::native::ide::install: Checking if Nx Console extension is installed with: cursor.cmd --list-extensions
+DEBUG nx::native::ide::install: Command 'cursor.cmd' not found, cannot check extension status
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:34.435Z - [AI-AGENTS]: Agent configuration status computation completed: 0 fully configured, 0 outdated, 3 partially configured, 2 non-configured
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.168Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.169Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.170Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.171Z - Closed a connection. Number of open connections: 1
+[NX v24.1.0 Daemon Server] - 2026-12-03T13:26:38.171Z - Established a connection. Number of open connections: 2
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.170Z - [Messenger] Setting up socket listeners
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.170Z - [Messenger] listen() complete
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.504Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.504Z - [Messenger] Message sent
+[NX v24.1.0 Daemon Client] - 2026-12-03T13:26:38.505Z - [Messenger] Socket error: write EPIPE
+
+
+
+More information: c:\Users\Administrator\projets\Abbatezlapplication\.nx\workspace-data\d\daemon.log

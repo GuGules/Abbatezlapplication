@@ -16,7 +16,7 @@ async function abbattezLaCitadelle() {
 </script>
 <template>
   <button class="abattezLeBouton" v-on:click="abbattezLaCitadelle">
-    <img src="/lfi.png" class="lfi-logo"/>
+    <img alt="Logo trop stylé de la france insoumise" src="/lfi.png" class="lfi-logo"/>
   </button>
 </template>
 
