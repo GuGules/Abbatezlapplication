@@ -58,6 +58,7 @@ onBeforeMount(() => {
   justify-content: end;
   align-items: start;
   position: absolute;
+  z-index: -1;
 }
 
 

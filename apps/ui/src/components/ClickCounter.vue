@@ -19,6 +19,5 @@ const clickerStore = useClickerStore();
   font-optical-sizing: auto;
   font-size: 120px;
   font-style: normal;
-  z-index: 1000; 
 }
 </style>
