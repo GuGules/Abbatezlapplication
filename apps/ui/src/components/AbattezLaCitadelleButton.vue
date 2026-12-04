@@ -1,10 +1,15 @@
 <script setup lang="ts">
+import { useClickerStore } from '../stores/clickerStore';
+
 
 const emits = defineEmits(["buttonPushed"]);
 
 async function abbattezLaCitadelle() {
   emits("buttonPushed")
-  const audio = new Audio("/abattttttttttteeezzzzzz.mp3");
+
+  const audioURI = ((useClickerStore().counter + 1) % 1000 == 0)? "/RaphaelGluscksmannnnnnnnnnnnnn.mp3" : "/abattttttttttteeezzzzzz.mp3"
+
+  const audio = new Audio(audioURI);
   let playing = false;
   if (!playing) {
     playing = true;
